@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nombre": "Álbum Mundial Argentina",
+    "claseAlbum": "Mundial",
+    "pais": "Argentina",
+    "imagen": "/assets/img/fondos/Argentina/AlbumArgentina.png"
+  },
+  {
+    "id": 2,
+    "nombre": "Álbum Mundial Brasil",
+    "claseAlbum": "Mundial",
+    "pais": "Brasil",
+    "imagen": "/assets/img/fondos/Brasil/AlbumBrasil.png"
+  },
+  {
+    "id": 3,
+    "nombre": "Álbum Mundial Francia",
+    "claseAlbum": "Mundial",
+    "pais": "Francia",
+    "imagen": "/assets/img/fondos/Francia/AlbumFrancia.png"
+  }
+]
